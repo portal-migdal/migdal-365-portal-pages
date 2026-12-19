@@ -1,0 +1,1 @@
+function e(e){let t=String(e??``).replace(/\D/g,``);return t.startsWith(`00972`)?t=t.slice(5):t.startsWith(`972`)&&(t=t.slice(3)),t=t.replace(/^0+/,``),/^5\d{8}$/.test(t)}function t(t){let n=String(t??``).trim();return n&&!e(n)?n:null}export{t};

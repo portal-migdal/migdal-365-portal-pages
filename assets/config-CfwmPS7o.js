@@ -1,0 +1,1 @@
+var e={endpoint:`https://func-m365sms-production-bfccdx.azurewebsites.net`.replace(/\/+$/,``),enabled:!1,hrContact:``,itContact:``};function t(){return e.enabled&&!!e.endpoint}export{e as n,t};
